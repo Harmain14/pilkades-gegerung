@@ -6,7 +6,7 @@
     "end_date": "2026-10-07",
     "time": "",
     "location": "Sekretariat Panitia",
-    "status": "Berlangsung",
+    "status": "Sudah dilaksanakan",
     "desc": "Pencalonan"
   },
   {
@@ -16,7 +16,7 @@
     "end_date": "2026-10-09",
     "time": "",
     "location": "Sekretariat Panitia",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pencalonan"
   },
   {
@@ -26,7 +26,7 @@
     "end_date": "2026-10-10",
     "time": "",
     "location": "Aula Kantor Desa Gegerung",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pencalonan"
   },
   {
@@ -36,7 +36,7 @@
     "end_date": "2026-10-16",
     "time": "",
     "location": "Sekretariat Panitia",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pencalonan"
   },
   {
@@ -46,7 +46,7 @@
     "end_date": "2026-10-24",
     "time": "",
     "location": "Sekretariat Panitia",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pencalonan"
   },
   {
@@ -56,7 +56,7 @@
     "end_date": "2026-10-27",
     "time": "",
     "location": "Aula Kantor Desa Gegerung",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pencalonan"
   },
   {
@@ -66,7 +66,7 @@
     "end_date": "2026-10-30",
     "time": "",
     "location": "Sekretariat Panitia",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pencalonan"
   },
   {
@@ -76,7 +76,7 @@
     "end_date": "2026-11-03",
     "time": "",
     "location": "Sekretariat Panitia",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pencalonan"
   },
   {
@@ -86,7 +86,7 @@
     "end_date": "2026-11-09",
     "time": "",
     "location": "Aula Kantor Desa Gegerung",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pencalonan"
   },
   {
@@ -96,7 +96,7 @@
     "end_date": "2026-11-11",
     "time": "",
     "location": "Aula Kantor Desa Gegerung",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pencalonan"
   },
   {
@@ -106,7 +106,7 @@
     "end_date": "2026-11-12",
     "time": "",
     "location": "Halaman Kantor Desa Gegerung",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pencalonan"
   },
   {
@@ -116,7 +116,7 @@
     "end_date": "2026-10-24",
     "time": "",
     "location": "Sekretariat Panitia",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Perpanjangan Pendaftaran Calon"
   },
   {
@@ -126,7 +126,7 @@
     "end_date": "2026-11-05",
     "time": "",
     "location": "Sekretariat Panitia",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Perpanjangan Pendaftaran Calon"
   },
   {
@@ -136,7 +136,7 @@
     "end_date": "2026-11-09",
     "time": "",
     "location": "Aula Kantor Desa Gegerung",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Perpanjangan Pendaftaran Calon"
   },
   {
@@ -146,7 +146,7 @@
     "end_date": "2026-11-11",
     "time": "",
     "location": "Aula Kantor Desa Gegerung",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Perpanjangan Pendaftaran Calon"
   },
   {
@@ -156,7 +156,7 @@
     "end_date": "2026-11-12",
     "time": "",
     "location": "Halaman Kantor Desa Gegerung",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Perpanjangan Pendaftaran Calon"
   },
   {
@@ -166,7 +166,7 @@
     "end_date": "2026-11-14",
     "time": "",
     "location": "Online",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pembentukan dan Bimtek KPPS"
   },
   {
@@ -176,7 +176,7 @@
     "end_date": "2026-11-23",
     "time": "",
     "location": "Kantor Bupati Lombok Barat, Gerung",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Pembentukan dan Bimtek KPPS"
   },
   {
@@ -186,7 +186,7 @@
     "end_date": "2026-12-04",
     "time": "",
     "location": "Kondisional",
-    "status": "Akan Datang",
+    "status": "Sudah dilaksanakan",
     "desc": "Kampanye dan Masa Tenang"
   },
   {
@@ -196,7 +196,7 @@
     "end_date": "2026-12-08",
     "time": "",
     "location": "-",
-    "status": "Akan Datang",
+    "status": "Sedang Berlangsung",
     "desc": "Kampanye dan Masa Tenang"
   },
   {
